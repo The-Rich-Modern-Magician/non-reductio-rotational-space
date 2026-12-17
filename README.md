@@ -7,15 +7,15 @@
 ## 4-Space Architecture
 1. **`RealReductioSpace`**: Physical universe governed strictly by Reductio ad Absurdum and energy conservation laws.
 2. **`ImaginaryReductioSpace`**: Parallel worlds bound by alternate causalities yet still constrained by Reductio logic.
-3. **`RealNonReductioRotationalSpace`**: Anchored boundary space where imaginary logic acts as phase rotation (\[e^{i\theta }\]⁠), shifting matter into a phase-transparent state coupled to reality via Aharonov–Bohm-like magnetic vector potential phase tethering, locally suspending conservation for equivalent-exchange energy extraction (allocatedMassCollateral).
+3. **`RealNonReductioRotationalSpace`**: Anchored boundary space where imaginary logic acts as phase rotation ($e^{i\theta}$), shifting matter into a phase-transparent state coupled to reality via Aharonov–Bohm-like magnetic vector potential phase tethering, locally suspending conservation for equivalent-exchange energy extraction (allocatedMassCollateral).
 4. **`ImaginaryForbiddenRotationalSpace`**: The absolute Unseen realm governed purely by the Principle of Explosion (`Void -> a`), resulting in irreversible transition once `anchorCoherence` drops below the critical threshold.
 
-## - Phase Stability, Superconducting Tethering & Regenerative Coupling
+## Phase Stability, Superconducting Tethering & Regenerative Coupling
 Maintaining a phase-transparent state requires macroscopic quantum coherence and an ultra-low-noise environment:
 
-Superconducting Phase Anchor: Locking onto magnetic vector potentials requires superconducting substrates that sustain a unified phase wavefunction without resistive Joule heating.
-Thermal & Optical Decoherence: High temperatures (Carnot thermal noise) and intense visible light act as high-frequency electromagnetic jamming, collapsing the delicate phase tether.
-Phase-Regenerative Turbo Mechanism: Analogous to a hybrid turbocharger (MGU-H) harvesting exhaust resistance to amplify torque, the boundary interface converts phase-shift dissipation into high-torque surplus energy within a shielded cryogenic regime.
+- Superconducting Phase Anchor: Locking onto magnetic vector potentials requires superconducting substrates that sustain a unified phase wavefunction without resistive Joule heating.
+- Thermal & Optical Decoherence: High temperatures (Carnot thermal noise) and intense visible light act as high-frequency electromagnetic jamming, collapsing the delicate phase tether.
+- Phase-Regenerative Turbo Mechanism: Analogous to a hybrid turbocharger (MGU-H) harvesting exhaust resistance to amplify torque, the boundary interface converts phase-shift dissipation into high-torque surplus energy within a shielded cryogenic regime.
 
 
 ## Quick Start
